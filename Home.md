@@ -6,7 +6,7 @@
 
 ![W4PffwStatsHourly](https://github.com/sonertari/W4Pffw/blob/master/PFFW/screenshots/W4PffwStatsHourly.png)
 
-![W4PffwLogsArchives](https://github.com/sonertari/W4Pffw/blob/master/PFFW/screenshots/W4PffwLogsArchives.png)
-
 ![W4PffwGraphsStates](https://github.com/sonertari/W4Pffw/blob/master/PFFW/screenshots/W4PffwGraphsStates.png)
+
+![W4PffwLogsArchives](https://github.com/sonertari/W4Pffw/blob/master/PFFW/screenshots/W4PffwLogsArchives.png)
 
